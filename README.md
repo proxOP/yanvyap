@@ -1,15 +1,6 @@
 # yanvyap
 A compliance-first, AI-driven trading agent that analyzes publicly available news, policy announcements, and macro events to generate explainable, event-based trading decisions. Built with a modular multi-agent architecture, strict risk controls, and broker-based execution—without insider data, HFT, or fund custody.
 
-## AI-Driven Public Information Trading Agent
-
-**Author:** Prateek Kumar  
-**Version:** v0.1 (Draft)  
-**Status:** Internal / Concept  
-**Last Updated:** 2025  
-
----
-
 ## 1. Product Overview
 
 The AI-Driven Public Information Trading Agent is a persistent, automated trading system designed to analyze **publicly available information** such as news, government announcements, policy decisions, and expert commentary to make discretionary stock trading decisions.
