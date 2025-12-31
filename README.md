@@ -1,4 +1,4 @@
-# Yanvyap  
+# yanvyap  
 ### AI-Driven Public Information Trading Agent
 
 **Yanvyap** is a compliance-first, AI-driven trading system that analyzes **publicly available information**—such as news, government announcements, policy decisions, and expert commentary—to generate **event-driven, discretionary trading decisions**.
