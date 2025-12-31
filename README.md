@@ -1,285 +1,119 @@
-# yanvyap
-A compliance-first, AI-driven trading agent that analyzes publicly available news, policy announcements, and macro events to generate explainable, event-based trading decisions. Built with a modular multi-agent architecture, strict risk controls, and broker-based execution—without insider data, HFT, or fund custody.
+# Yanvyap  
+### AI-Driven Public Information Trading Agent
 
-## 1. Product Overview
+**Yanvyap** is a compliance-first, AI-driven trading system that analyzes **publicly available information**—such as news, government announcements, policy decisions, and expert commentary—to generate **event-driven, discretionary trading decisions**.
 
-The AI-Driven Public Information Trading Agent is a persistent, automated trading system designed to analyze **publicly available information** such as news, government announcements, policy decisions, and expert commentary to make discretionary stock trading decisions.
+The system is designed to mimic **human-style macro and policy reasoning**, augmented by AI agents for faster information synthesis, verification, and execution—while strictly avoiding insider information, market manipulation, and custodial fund handling.
 
-The system mimics **human-style macro and event-driven trading**, enhanced by AI agents capable of faster information processing, correlation, and execution—while strictly adhering to legal and ethical boundaries.
-
-The system explicitly avoids:
-- Insider or non-public information
-- Market manipulation techniques
-- High-frequency or latency arbitrage trading
-- Custodial handling of user funds
+> ⚠️ **Internal / Private Project**  
+> This repository is currently intended for development and experimentation among invited collaborators only.
 
 ---
 
-## 2. Problem Statement
+## 🔍 Problem Statement
 
-Retail traders are consistently disadvantaged due to:
-- Delayed access to breaking policy and political news
-- Inability to continuously monitor multiple information sources
-- Difficulty correlating political decisions with sector- or company-level impact
-- Emotional and inconsistent decision-making
+Retail traders are structurally disadvantaged due to:
+- Delayed access to policy and political developments  
+- Inability to continuously monitor multiple public sources  
+- Difficulty correlating macro events to sector or company-level impact  
+- Emotion-driven and inconsistent decision-making  
 
-While such information is publicly available, **speed, synthesis, and reasoning** are the limiting factors.  
-This system addresses those limitations using AI-driven continuous monitoring and structured reasoning.
-
----
-
-## 3. Product Objectives
-
-### Primary Objectives
-- Continuously ingest public information 24/7
-- Detect policy, political, and macroeconomic events
-- Correlate events to affected sectors and companies
-- Execute trades via broker APIs under strict controls
-- Maintain transparency, explainability, and auditability
-
-### Secondary Objectives
-- Reduce reaction latency to public events
-- Minimize emotional bias in trading
-- Enable scalable, modular agent architecture
-- Ensure regulatory compliance by design
+Yanvyap addresses these challenges using **continuous monitoring, structured reasoning, and controlled automation**, built entirely on **public, auditable data**.
 
 ---
 
-## 4. Product Scope
+## 🎯 Core Principles
 
-### In-Scope
-- Public news ingestion and analysis
-- Government and policy announcement tracking
-- Public social media monitoring (e.g., X posts)
-- Event-driven discretionary trading
-- Broker API-based execution
-- Risk and compliance enforcement
-
-### Out-of-Scope
-- Insider trading or leaked information
-- Private chats, tip-offs, or paid signals
-- High-frequency trading (HFT)
-- Market-making or arbitrage strategies
-- Fund pooling or custodial wallets
-- Guaranteed profit mechanisms
+- **Public information only** (no leaks, tips, or non-public data)
+- **Compliance-first by design**
+- **Explainable and auditable decisions**
+- **User-controlled capital**
+- **No guaranteed returns**
 
 ---
 
-## 5. Target Users
+## 🧠 System Architecture (High-Level)
 
-### Primary Users
-- Retail traders seeking automated, event-driven strategies
-- Technically aware users comfortable with API-based trading
+Yanvyap follows a **modular multi-agent architecture**:
 
-### Secondary Users
-- Analysts experimenting with AI-assisted discretionary trading
-- Developers evaluating multi-agent trading architectures
+1. **Ingestion Agent**  
+   Continuously monitors public news, government releases, and public social platforms.
 
----
+2. **Intelligence Agent**  
+   Extracts entities (people, companies, policies) and builds event → sector → company relationships.
 
-## 6. Data Sources
+3. **Verification Agent**  
+   Confirms events across multiple independent and credible sources, filtering low-confidence signals.
 
-### Allowed (Public Only)
-- National and regional news outlets
-- Government press releases
-- Parliamentary and ministry announcements
-- Corporate disclosures and filings
-- Public speeches and interviews
-- Public social media posts
-- Public analyst and expert commentary
+4. **Trading Reasoning Agent**  
+   Applies discretionary, human-like reasoning to assess risk, timing, uncertainty, and potential impact.
 
-### Disallowed
-- Non-public or embargoed information
-- Leaks or private communications
-- Scraped private groups or forums
-- Rumors without credible publication
+5. **Risk & Compliance Agent**  
+   Enforces exposure limits, cooldowns, regulatory constraints, and maintains audit logs.
 
-**All data is timestamped and stored with source attribution.**
+6. **Execution Agent**  
+   Executes trades via broker APIs with safeguards, manual overrides, and kill-switch support.
 
 ---
 
-## 7. Political & Policy Event Analysis
-
-The system may analyze:
-- Policy decisions impacting sectors (energy, infra, defense, etc.)
-- Publicly reported relationships between political figures and companies
-- Public corporate ownership disclosures
-
-### Safeguards
-- Relationships must be explicitly reported by credible media
-- No inferred or speculative connections
-- Multi-source confirmation required
-- Conservative confidence thresholds
-
-The system reacts **only after public disclosure**, not before.
-
----
-
-## 8. System Architecture
-
-### 8.1 Multi-Agent Design
-
-#### 1. Ingestion Agent
-- Monitors public news and social platforms
-- Collects and tags events by sector, urgency, and topic
-
-#### 2. Intelligence Agent
-- Extracts entities (people, companies, policies)
-- Builds event → sector → company relationships
-- Performs sentiment and impact scoring
-
-#### 3. Verification Agent
-- Confirms events across multiple independent sources
-- Rejects low-confidence or single-source events
-
-#### 4. Trading Reasoning Agent
-- Performs human-like discretionary reasoning
-- Assesses risk, upside, timing, and uncertainty
-- Generates trade intent (buy/sell/hold)
-
-#### 5. Risk & Compliance Agent
-- Enforces exposure limits
-- Applies cooldown periods
-- Ensures regulatory constraints
-- Maintains audit logs
-
-#### 6. Execution Agent
-- Connects to broker APIs
-- Executes trades with safeguards
-- Supports manual override and kill switch
-
----
-
-## 9. Broker Integration
-
-The system integrates with **[Zerodha](chatgpt://generic-entity?number=0)** using official APIs.
-
-### Execution Model
-- Users trade via their own broker accounts
-- API keys are user-controlled
-- No centralized custody of funds
-- Explicit consent required for execution
-
----
-
-## 10. Wallet & Capital Handling
+## 📊 Data Sources
 
 ### Allowed
-- Using user’s existing broker balance
-- Read-only access for analysis
-- Trade execution permissions only
+- Public news outlets  
+- Government and regulatory announcements  
+- Corporate disclosures and filings  
+- Public speeches and interviews  
+- Public social media posts  
+- Public analyst and expert commentary  
 
 ### Disallowed
-- Centralized wallets
-- Fund pooling
-- Holding or transferring user capital
+- Insider or non-public information  
+- Leaks, rumors, or private communications  
+- Scraped private groups or paid signals  
 
-This aligns with **[SEBI](chatgpt://generic-entity?number=1)** regulations.
-
----
-
-## 11. Functional Requirements
-
-- Continuous public data ingestion
-- Event detection and classification
-- Multi-source verification
-- Explainable trade reasoning
-- Broker API-based execution
-- User-configurable risk parameters
-- Trade logging and reporting
+All data is **timestamped and stored with source attribution**.
 
 ---
 
-## 12. Non-Functional Requirements
+## 🔐 Capital & Execution Model
 
-- High availability (24/7 operation)
-- Low-latency event processing
-- Secure credential storage
-- Fault tolerance and retries
-- Immutable audit logs
-
----
-
-## 13. Risk Management
-
-### Trading Controls
-- Maximum position size limits
-- Daily and weekly loss caps
-- Sector exposure limits
-- Cool-down after major announcements
-
-### System Controls
-- Manual override
-- Emergency kill switch
-- Alerting on abnormal behavior
+- Trades are executed via **user-owned broker accounts**
+- API keys remain under user control
+- No centralized wallets or fund custody
+- Explicit user consent required for execution
 
 ---
 
-## 14. Explainability & Auditing
+## 🧪 Development Status
 
-Each trade must include:
-- Triggering event summary
-- Source URLs
-- Reasoning chain
-- Risk assessment
-- Timestamped logs
-
-This ensures legal defensibility and user trust.
+- **Stage:** Concept / Prototype  
+- **Current Focus:**  
+  - Event detection & verification  
+  - Explainable reasoning pipelines  
+  - Paper trading and simulation  
 
 ---
 
-## 15. Compliance & Legal Constraints
+## ⚖️ Legal & Compliance Disclaimer
 
-- Public information only
-- No insider or speculative inference
-- No guaranteed returns
-- User-controlled capital
-- Compliance with SEBI and broker TOS
+Yanvyap is an **experimental research project**.  
+It does **not** provide financial advice, guarantees, or investment recommendations.
 
----
-
-## 16. MVP Roadmap
-
-### Phase 1 – Paper Trading
-- Limited sources
-- No real capital
-- Manual review optional
-
-### Phase 2 – Controlled Live Trading
-- Strict risk limits
-- Limited sectors
-- Automated execution
-
-### Phase 3 – Expansion
-- Multi-country support
-- Advanced reasoning
-- Formal compliance review
+All decisions are based solely on **publicly available information**, and users are fully responsible for their trading activity and compliance with applicable regulations.
 
 ---
 
-## 17. Success Metrics
+## 🚧 Roadmap (High-Level)
 
-- Event detection latency
-- Correlation accuracy
-- Risk-adjusted returns (informational)
-- System uptime
-- Compliance incidents (target: zero)
+- **Phase 1:** Paper trading with limited sources  
+- **Phase 2:** Controlled live trading with strict risk limits  
+- **Phase 3:** Expanded reasoning, multi-market support, and formal compliance review  
 
 ---
 
-## 18. Known Limitations
+## 🤝 Collaboration
 
-- Dependent on media accuracy
-- False positives possible
-- Regulatory changes may require adaptation
-- Political sensitivity requires conservative thresholds
+This repository is private and accessible only to invited collaborators.  
+If you are working on this project, please follow internal contribution and security guidelines.
 
 ---
-
-## 19. Conclusion
-
-This PRD defines a **compliance-first, AI-assisted discretionary trading system** built entirely on public information. With strong safeguards, transparent reasoning, and user-controlled execution, the system is technically feasible, legally cautious, and scalable for future expansion.
-
----
-
-**End of Document**
